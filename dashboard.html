@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SITTA - Dashboard</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="tampilGreeting()">
+
+    <div class="dashboard-container">
+
+        <div class="header-dashboard">
+
+            <div>
+                <!-- GREETING USER -->
+                <h1 id="greeting"></h1>
+
+                <p class="welcome-text">
+                    Selamat datang di Sistem Informasi SITTA
+                </p>
+            </div>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+        <h2>Menu Utama</h2>
+
+        <div class="menu-dashboard">
+
+            <button onclick="window.location.href='stok.html'">
+                Informasi Bahan Ajar
+            </button>
+
+            <button onclick="window.location.href='tracking.html'">
+                Tracking Pengiriman
+            </button>
+
+            <button>
+                Laporan
+            </button>
+
+            <button>
+                Histori Transaksi
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- SCRIPT WAJIB -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
